@@ -1,0 +1,46 @@
+{
+  "max": 80,
+  "humeurs": [
+    {
+      "niveau": 1,
+      "nom": "Il boude",
+      "mots": ["nul", "bête", "idiot", "bouffon", "ennuyeux"],
+      "phrases": [
+        "Hmm… je ne réponds pas à ça.",
+        "Je boude. Reviens quand tu seras plus gentil.",
+        "Pas envie de répondre, là.",
+        "Tu m'as vexé… je me tais."
+      ]
+    },
+    {
+      "niveau": 2,
+      "nom": "Il se vexe",
+      "mots": ["stupide", "inutile", "moche", "casse-pieds", "t'es bête", "tu es bête", "tu m'énerves"],
+      "phrases": [
+        "Hmph ! Je te tourne le dos.",
+        "Ça, c'est pas gentil du tout. Je ne réponds pas.",
+        "Tu peux répéter, je ne t'écoute plus.",
+        "Même un fantôme a des sentiments, tu sais."
+      ]
+    },
+    {
+      "niveau": 3,
+      "nom": "Il se fâche",
+      "mots": ["imbécile", "abruti", "tu sers à rien", "je te déteste", "ferme-la", "gaou", "dégage"],
+      "phrases": [
+        "Là, c'est trop ! Je ne te réponds plus.",
+        "Je suis fâché tout rouge. Demande pardon !",
+        "Non, non et non. Excuse-toi d'abord.",
+        "Tu as dépassé les bornes. Je disparais… enfin presque."
+      ]
+    }
+  ],
+  "pardon": {
+    "mots": ["pardon", "désolé", "excuse", "excuse-moi", "je m'excuse", "mes excuses"],
+    "phrases": [
+      "Bon… ça va, je te pardonne. On reprend ?",
+      "Excuses acceptées. Mais ne recommence pas !",
+      "Allez, c'est oublié. Je t'écoute."
+    ]
+  }
+}
